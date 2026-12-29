@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/dc/4e/20/dc4e202a57240f4d414d3b99f76d95c7.gif" width="100%" height="200" style="object-fit:cover;border-radius:10px;" alt="banner" />
+<img src="https://i.pinimg.com/originals/dc/4e/20/dc4e202a57240f4d414d3b99f76d95c7.gif" width="480" style="border-radius:10px;" alt="banner" />
 
 <br/>
 
