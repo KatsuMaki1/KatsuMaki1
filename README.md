@@ -9,7 +9,8 @@
 <img src="https://i.pinimg.com/originals/dc/4e/20/dc4e202a57240f4d414d3b99f76d95c7.gif" width="480" style="border-radius:10px;" alt="banner" />
 
 <br/>
-**`Focusing`** · France
+
+France
 
 Bringing Nintendo consoles (Wii U, 3DS) back online: NEX, Quazal, Blaze, and the homebrew that goes with it.
 
