@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=800&color=E53935&center=true&vCenter=true&width=600&lines=+Katsu;+Founder+%26+Owner+%40+Protarium-Network;+Wii+U+%2F+Nintendo+network+revival" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com/demo/?color=F70000&lines=Katsu;Founder+%26+Owner+at+%40Protarium-Network;Wii+U%2F+Nintendo+Modder" alt="typing" />
 
 **`Focusing`** · France
 
